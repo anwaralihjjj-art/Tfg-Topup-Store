@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Fire Top Up - মূল্য তালিকা</title>
+    <!-- Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Apply the Inter font family */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- Main container for the card, centered and responsive -->
+    <div class="container mx-auto max-w-2xl">
+        <!-- Main content card with rounded corners and shadow -->
+        <div class="bg-white rounded-xl shadow-lg p-6 md:p-10">
+            <!-- Header section with a prominent title -->
+            <header class="text-center mb-8">
+                <h1 class="text-4xl font-bold text-gray-800">Free Fire Top Up</h1>
+                <p class="text-xl text-gray-600 mt-2">মূল্য তালিকা 💲</p>
+            </header>
+
+            <!-- Subscription Packages Section -->
+            <section class="mb-8">
+                <h2 class="text-2xl font-semibold text-gray-700 border-b-2 border-dashed border-gray-300 pb-2 mb-4">
+                    সাবস্ক্রিপশন প্যাকেজ
+                </h2>
+                <ul class="space-y-3 text-lg">
+                    <!-- List item for a package with a flex layout for alignment -->
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">সাপ্তাহিক সাবস্ক্রিপশন:</span>
+                        <span class="text-blue-600 font-bold">BDT ১৫৪ 💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">মাসিক সাবস্ক্রিপশন:</span>
+                        <span class="text-blue-600 font-bold">BDT ৭৭০💲</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Diamond Packages Section -->
+            <section>
+                <h2 class="text-2xl font-semibold text-gray-700 border-b-2 border-dashed border-gray-300 pb-2 mb-4">
+                    💎 ডায়মন্ড প্যাকেজ
+                </h2>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-lg">
+                    <!-- List item for a diamond package -->
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ২৫ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ২৪💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ৫০ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ৩৮💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ১১৫ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ৭৯💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ২৪০ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ১৫৮💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ৩৫৫ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ২৩৮💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ৪৮০ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ৩১৬💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ৬১০ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ৪১০💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ৮৫০ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ৫৭০💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ১,২৪০ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ৮২০💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ১,৮৫০ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ১,২৩০💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ২,৫৩০ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ১,৬৫০💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ৫,০৬০ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ৩,২৮০💲</span>
+                    </li>
+                    <li class="flex justify-between items-center bg-gray-50 p-4 rounded-lg">
+                        <span class="text-gray-900 font-medium">💎 ১০,১২০ ডায়মন্ড:</span>
+                        <span class="text-blue-600 font-bold">BDT ৬,৫৫০💲</span>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
